@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finest Chocolates of the Old World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;600&family=Lora:wght@400;500&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="wax-seal">
+                <svg viewBox="0 0 100 100" class="seal-svg">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#C9A469" stroke-width="2"/>
+                    <text x="50" y="55" text-anchor="middle" font-family="Cinzel" font-size="12" fill="#C9A469">C</text>
+                </svg>
+            </div>
+            <h1 class="hero-title">Finest Chocolates of the Old World</h1>
+            <p class="hero-subtext">Crafted in the timeless tradition of London's finest chocolatiers.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Buy Chocolates</button>
+                <button class="btn-outline">Our Heritage</button>
+            </div>
+            <div class="feather-pen">
+                <svg viewBox="0 0 50 100" class="pen-svg">
+                    <path d="M25 10 L30 5 L35 10 L30 20 Z" fill="#C9A469" opacity="0.6"/>
+                    <line x1="30" y1="20" x2="30" y2="90" stroke="#C9A469" stroke-width="2" opacity="0.6"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <div class="video-background-wrapper">
+        <video autoplay loop muted playsinline class="shared-video-background">
+            <source src="bg.mp4" type="video/mp4">
+        </video>
+    </div>
+    <!-- 3D Chocolate Bar Section -->
+    <section class="chocolate-3d-section">
+        <div id="chocolate-container"></div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections">
+        <h2 class="section-title">London Classics</h2>
+        <div class="collections-grid">
+            <div class="collection-card">
+                <div class="card-frame">
+                    <div class="card-content">
+                        <div class="collection-card-image" style="background-image: url('drak chocolate.jpg');"></div>
+                        <h3>The Victorian Dark</h3>
+                        <p>Rich, bold, and timeless</p>
+                        <div class="card-ornament"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-frame">
+                    <div class="card-content">
+                        <div class="collection-card-image" style="background-image: url('milk.jpg');"></div>
+                        <h3>Royal Milk Delight</h3>
+                        <p>Creamy elegance fit for royalty</p>
+                        <div class="card-ornament"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-frame">
+                    <div class="card-content">
+                        <div class="collection-card-image" style="background-image: url('box.jpg');"></div>
+                        <h3>Queen's Artisan Box</h3>
+                        <p>A curated selection of masterpieces</p>
+                        <div class="card-ornament"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section class="bestsellers">
+        <div class="bestsellers-background"></div>
+        <h2 class="section-title">Market Favorites</h2>
+        <div class="bestsellers-grid">
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('p1.png');"></div>
+                <h3>Classic Truffle Collection</h3>
+                <p class="price">£24.99</p>
+                <button class="btn-copper">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('p2.png');"></div>
+                <h3>Dark Chocolate Bars</h3>
+                <p class="price">£18.99</p>
+                <button class="btn-copper">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('p3.png');"></div>
+                <h3>Holiday Gift Box</h3>
+                <p class="price">£34.99</p>
+                <button class="btn-copper">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story">
+        <div class="story-content">
+            <div class="story-image-frame">
+                <div class="frame-outer"></div>
+                <div class="frame-inner">
+                    <div class="diamond-corner diamond-top-left"></div>
+                    <div class="diamond-corner diamond-top-right"></div>
+                    <div class="diamond-corner diamond-bottom-left"></div>
+                    <div class="diamond-corner diamond-bottom-right"></div>
+                    <div class="story-image"></div>
+                </div>
+            </div>
+            <div class="story-text">
+                <h2 class="story-title">Our Heritage</h2>
+                <h3 class="story-subtitle">SINCE 1898, CRAFTED WITH TRADITION</h3>
+                <p class="story-paragraph">
+                    In the heart of Victorian London, our chocolatiers began a journey that would span generations. 
+                    Each piece is crafted using time-honored techniques passed down through the ages, ensuring that 
+                    every bite carries the essence of the old world. Our commitment to excellence has remained 
+                    unwavering, from the gaslit streets of the 19th century to the modern day.
+                </p>
+                <p class="story-paragraph">
+                    Sir Edmund Thornbury established our legacy over five generations ago, creating confections 
+                    that graced the Royal Court. Every truffle, every bonbon, every creation from our Westminster 
+                    atelier tells a story of tradition, passion, and uncompromising quality.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="testimonials-container">
+            <div class="testimonial-card-wrapper">
+                <div class="testimonial-card active" data-index="0">
+                    <div class="quotation-mark">"</div>
+                    <div class="testimonial-header">
+                        <div class="header-line"></div>
+                        <h3 class="testimonial-number">TESTIMONIAL NO. 1</h3>
+                        <div class="header-line"></div>
+                    </div>
+                    <p class="testimonial-quote">"The finest chocolate I've tasted since my visit to London in 1920. Simply extraordinary!"</p>
+                    <p class="testimonial-name">LADY MARGARET</p>
+                    <p class="testimonial-details">Kensington • July 1920</p>
+                    <div class="dog-ear"></div>
+                </div>
+                <div class="testimonial-card" data-index="1">
+                    <div class="quotation-mark">"</div>
+                    <div class="testimonial-header">
+                        <div class="header-line"></div>
+                        <h3 class="testimonial-number">TESTIMONIAL NO. 2</h3>
+                        <div class="header-line"></div>
+                    </div>
+                    <p class="testimonial-quote">"Each piece tells a story. The craftsmanship is evident in every bite. A treasure indeed."</p>
+                    <p class="testimonial-name">SIR EDWARD</p>
+                    <p class="testimonial-details">Mayfair • August 1921</p>
+                    <div class="dog-ear"></div>
+                </div>
+                <div class="testimonial-card" data-index="2">
+                    <div class="quotation-mark">"</div>
+                    <div class="testimonial-header">
+                        <div class="header-line"></div>
+                        <h3 class="testimonial-number">TESTIMONIAL NO. 3</h3>
+                        <div class="header-line"></div>
+                    </div>
+                    <p class="testimonial-quote">"Reminds me of my grandmother's stories. The quality and tradition shine through beautifully."</p>
+                    <p class="testimonial-name">MRS. VICTORIA</p>
+                    <p class="testimonial-details">Chelsea • September 1922</p>
+                    <div class="dog-ear"></div>
+                </div>
+                <div class="testimonial-card" data-index="3">
+                    <div class="quotation-mark">"</div>
+                    <div class="testimonial-header">
+                        <div class="header-line"></div>
+                        <h3 class="testimonial-number">TESTIMONIAL NO. 4</h3>
+                        <div class="header-line"></div>
+                    </div>
+                    <p class="testimonial-quote">"The Victorian Dark is unparalleled. A masterpiece of chocolate making that honors the old ways."</p>
+                    <p class="testimonial-name">LORD W KWOOD</p>
+                    <p class="testimonial-details">Westminster • July 1927</p>
+                    <div class="dog-ear"></div>
+                </div>
+            </div>
+            
+            <div class="testimonial-truffle">
+                <div class="truffle-3d"></div>
+            </div>
+            
+            <div class="testimonial-navigation">
+                <button class="nav-arrow nav-prev" aria-label="Previous testimonial">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                </button>
+                <div class="testimonial-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                </div>
+                <button class="nav-arrow nav-next active" aria-label="Next testimonial">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-background"></div>
+        <div class="newsletter-content">
+            <div class="newsletter-icon-wrapper">
+                <svg class="newsletter-main-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+            </div>
+            <h2 class="newsletter-title">Join the London Society of Chocolate Aficionados</h2>
+            <form class="newsletter-form">
+                <div class="envelope-input">
+                    <svg class="mail-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn-envelope">Subscribe</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Our Heritage</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Craftsmanship</a></li>
+                    <li><a href="#">Awards</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="#">Dark Chocolate</a></li>
+                    <li><a href="#">Milk Chocolate</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="#">Visit Us</a></li>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Wholesale</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Finest Chocolates of the Old World. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
